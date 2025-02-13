@@ -7,6 +7,7 @@ Jan-31-2025:
 We finished project part 1, discussed in Discord.
 
 Feb-09-2025:
+***
 
 Meeting time : 4:30pm
 Meeting location : Discord
