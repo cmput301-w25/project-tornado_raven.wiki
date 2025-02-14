@@ -26,3 +26,5 @@ Lucy Jing & Jingtao Zhang - Part 2 < User Interface Mockups and Storyboard Seque
 
 Anraj Singh Dhanju & Ishan Moudgil - Part 3 < CRC cards and updaing WIKI >
 > Responsible for developing Class-Responsibility-Collaborator (CRC) cards to define system interactions and updating the project Wiki to ensure documentation is accurate and up to date.
+
+![CRC cards](https://github.com/user-attachments/assets/49164ade-2b8b-47be-96fc-adae89fc03aa)
