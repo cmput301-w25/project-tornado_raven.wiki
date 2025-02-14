@@ -32,6 +32,8 @@ Date: February 14,2025
 
 On the due date of Project 2, we held a final meeting to review our tasks and progress. We discussed our individual contributions, addressed any remaining doubts with the TA, made necessary corrections, and cross-checked each other’s work to ensure accuracy and completeness.
 
+***
+
 Here are the CRC Cards:
 
 ![CRC cards](https://github.com/user-attachments/assets/49164ade-2b8b-47be-96fc-adae89fc03aa)
