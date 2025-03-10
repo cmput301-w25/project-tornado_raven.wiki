@@ -69,3 +69,18 @@ UML DIagram:
 
 ![WhatsApp Image 2025-03-10 at 12 57 58_c9c21bc9](https://github.com/user-attachments/assets/75ed6ec4-e9c2-45c1-a504-58fb553d1605)
 UML link (drawio): https://drive.google.com/file/d/12IreUiGihDAFG_6feonu1sgd7OVyjCPa/view?usp=sharing
+
+UI for a few important pages:
+![image](https://github.com/user-attachments/assets/2b42f7fa-cd53-49b8-8aa6-0dcef18771f7)
+![image](https://github.com/user-attachments/assets/b0def7c0-cf58-4c6a-96e5-f787f7c36dee)
+![image](https://github.com/user-attachments/assets/090931bd-c01c-44b1-9127-f7f54f74d347)
+![image](https://github.com/user-attachments/assets/35fce202-b48f-4d89-927d-4bb210d18cee)
+![image](https://github.com/user-attachments/assets/77a5dbed-6ddf-4c74-bd13-0fa094a26156)
+![image](https://github.com/user-attachments/assets/295057bb-146c-4a89-98f3-7194a8d401f9)
+![image](https://github.com/user-attachments/assets/15597d4a-a2f6-4e1a-8e3d-e2356f1ebb17)
+
+
+
+
+
+
