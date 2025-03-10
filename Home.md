@@ -60,3 +60,10 @@ Our team met in Rutherford to refine and improve the UI design while also addres
 Daye: March 5, 2025
 
 In this meeting, we clarified the relationship between users and moods within our application, leading to necessary adjustments in the UI design and backend logic. We also examined and revised the backend database structure. Another crucial topic of discussion was the implementation of test cases to validate the app’s functionality. By addressing these aspects, we made significant progress in aligning both the front-end and back-end with our project’s core objectives. 
+
+
+
+UML DIagram:
+![WhatsApp Image 2025-03-10 at 12 57 14_f4c307c0](https://github.com/user-attachments/assets/a3db10c0-8c4e-4b49-99c6-2ff218059468)
+![WhatsApp Image 2025-03-10 at 12 57 58_c9c21bc9](https://github.com/user-attachments/assets/75ed6ec4-e9c2-45c1-a504-58fb553d1605)
+UML link (drawio): https://drive.google.com/file/d/12IreUiGihDAFG_6feonu1sgd7OVyjCPa/view?usp=sharing
