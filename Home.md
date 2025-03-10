@@ -42,3 +42,21 @@ Here are the CRC Cards:
 Date: February 14,2025
 
 On the due date of Project 2, we held a final meeting to review our tasks and progress. We discussed our individual contributions, made necessary corrections and re-structuring, and cross-checked each other’s work to ensure accuracy and completeness. [Storyboard Sequence.pdf](https://github.com/user-attachments/files/18805756/Storyboard.Sequence.pdf) [UI Mockup.pdf](https://github.com/user-attachments/files/18805784/UI.Mockup.pdf)
+
+
+
+February 26, 2025
+
+During the lab session, our team gathered to establish a structured meeting schedule for that week. 
+
+Later, we reconvened on Discord to finalize the allocation of tasks among team members. We divided responsibilities into two primary areas: front-end and back-end development. Lucy Jing, Anraj Singh Dhanju, and Jingtao Zhang took charge of implementing UI design and interactivity, while Chenqi Yang, Ishan Moudgil, and Rosie Wang were assigned to design the Firebase database, integrate it with the Android app, and handle other backend functionalities. 
+
+This meeting ensured a clear understanding of individual responsibilities and set a foundation for collaborative development moving forward.
+
+February 27, 2025
+
+Our team met in Rutherford to refine and improve the UI design while also addressing technical challenges encountered in development. We engaged in discussions to identify UI elements that required modifications.
+
+March 5, 2025
+
+In this meeting, we clarified the relationship between users and moods within our application, leading to necessary adjustments in the UI design and backend logic. We also examined and revised the backend database structure. Another crucial topic of discussion was the implementation of test cases to validate the app’s functionality. By addressing these aspects, we made significant progress in aligning both the front-end and back-end with our project’s core objectives. 
