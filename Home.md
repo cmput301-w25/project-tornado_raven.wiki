@@ -73,7 +73,8 @@ UML link (drawio): https://drive.google.com/file/d/12IreUiGihDAFG_6feonu1sgd7OVy
 How pages are expected to interact:
 ![image](https://github.com/user-attachments/assets/2b42f7fa-cd53-49b8-8aa6-0dcef18771f7)
 
-UI for a few important pages:
+
+UI for a few important pages:  
 ![image](https://github.com/user-attachments/assets/b0def7c0-cf58-4c6a-96e5-f787f7c36dee)
 ![image](https://github.com/user-attachments/assets/090931bd-c01c-44b1-9127-f7f54f74d347)
 ![image](https://github.com/user-attachments/assets/35fce202-b48f-4d89-927d-4bb210d18cee)
