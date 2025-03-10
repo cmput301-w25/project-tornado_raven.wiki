@@ -45,7 +45,7 @@ On the due date of Project 2, we held a final meeting to review our tasks and pr
 
 
 
-February 26, 2025
+Date: February 26, 2025
 
 During the lab session, our team gathered to establish a structured meeting schedule for that week. 
 
@@ -53,10 +53,10 @@ Later, we reconvened on Discord to finalize the allocation of tasks among team m
 
 This meeting ensured a clear understanding of individual responsibilities and set a foundation for collaborative development moving forward.
 
-February 27, 2025
+Date: February 27, 2025
 
 Our team met in Rutherford to refine and improve the UI design while also addressing technical challenges encountered in development. We engaged in discussions to identify UI elements that required modifications.
 
-March 5, 2025
+Daye: March 5, 2025
 
 In this meeting, we clarified the relationship between users and moods within our application, leading to necessary adjustments in the UI design and backend logic. We also examined and revised the backend database structure. Another crucial topic of discussion was the implementation of test cases to validate the app’s functionality. By addressing these aspects, we made significant progress in aligning both the front-end and back-end with our project’s core objectives. 
