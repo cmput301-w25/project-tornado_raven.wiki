@@ -57,9 +57,13 @@ Date: February 27, 2025
 
 Our team met in Rutherford to refine and improve the UI design while also addressing technical challenges encountered in development. We engaged in discussions to identify UI elements that required modifications.
 
-Daye: March 5, 2025
+Date: March 5, 2025
 
 In this meeting, we clarified the relationship between users and moods within our application, leading to necessary adjustments in the UI design and backend logic. We also examined and revised the backend database structure. Another crucial topic of discussion was the implementation of test cases to validate the app’s functionality. By addressing these aspects, we made significant progress in aligning both the front-end and back-end with our project’s core objectives. 
+
+Date: March 13, 2025
+
+We had a team meeting during the lab hours after giving a presentation of our progess to the T.A. Our T.A asked us to specify the user who made that mood in our database so Chenqi and Rosie took charge of that part and the user stories of sequence 5 whih are related to the follow relationships among users. Ishan and Anraj took charge of the user stories of sequence 6 which includes implementing the google maps api in our app. Lucy and Zingtao were given the task of making the new ui for follow pages, changing the ui a little to make it look more appealing and to implement the offline storage functionality in user story sequence 7.
 
 
 
