@@ -95,6 +95,22 @@ We also discussed the Mood-following.
 
 ***
 Date: March 8,2025  
+We had a meeting to update the user stories and check all the items in milestone.  
+  
+***
+Date: March 15,2025  
+We had a meeting to discuss the following process. As the requirements updated, we need to update our UI to better fit the requirements. We move the mood history into the user profile. Left the space to following users and their moods. We also created a common space for the users to see all the moods posted to make them find new users to follow.  
+Lucy & Jingtao: UI modifying.  
+Rosie: Common space logic and following users' moods page.  
+Chenqi: Profile page update, mood history update, following users page and offline.  
+Ishan: Location functionalities.  
+Anraj: Image and photos and Location.  
+  
+***
+Date: March 19,2025  
+We followed the process and do some regular works.  
+  
+***
 
 
 
