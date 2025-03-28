@@ -85,6 +85,16 @@ UI for a few important pages:
 ![image](https://github.com/user-attachments/assets/295057bb-146c-4a89-98f3-7194a8d401f9)
 ![image](https://github.com/user-attachments/assets/15597d4a-a2f6-4e1a-8e3d-e2356f1ebb17)
 
+***
+Date: February 20,2025:  
+We held our meeting to distribute the tasks for each group members:  
+Lucy & Jingtao: The UI design.  
+Chenqi & Rosie: Essential classes design, mood history and profile.  
+Ishan & Anraj: Add, edit and delete moodEvents, testing.  
+We also discussed the Mood-following.  
+
+***
+Date: March 8,2025  
 
 
 
