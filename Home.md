@@ -103,9 +103,9 @@ We had a meeting to discuss the following process. As the requirements updated, 
 
 Jingtao: Some UI designs and offline functionalities.  
 
-Lucy: Implement the following users' page and common page and update the data structure on Firebase. Implement privacy level of moods.
+Lucy: Implement the followee page and common page and update the data structure on Firebase. Implement privacy level of moods.
 
-Rosie: Revise Common space logic and following users' moods page.  Implement comment functionality, the following requests and some other functionalities. In addition, she also helps fix bugs.
+Rosie: Revise Common space logic and implement the following users' moods page.  Implement comment functionality, the following requests and some other functionalities. In addition, she also helps fix bugs.
 
 Chenqi: Profile page update, mood history update, following users page and fixed offline. Implement and fix functionalities as required.
 
@@ -131,7 +131,7 @@ Decided to implement a timeline feature for displaying users' mood posts.
 
 Task Refinement and Assignment:
 Lucy: Write test code for the common page. Update project wiki.
-Chenqi & Rosie: Correct code to address feedback from Part 3. Implement wow factor (timeline) and write test code for the profile page and mood history page.
+Chenqi & Rosie: Correct code to address feedback from Part 3. Implement wow factor (timeline) and write test code for the profile page and following users page.
 Ishan: Work on UML diagrams and testing for the map feature.
 Jingtao:Test add, edit, and offline functionalities.
 Anraj: Create test cases for image functionality. Responsible for downloading and managing Java documentation.
