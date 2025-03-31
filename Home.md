@@ -100,10 +100,11 @@ We had a meeting to update the user stories and check all the items in milestone
 ***
 Date: March 15,2025  
 We had a meeting to discuss the following process. As the requirements updated, we need to update our UI to better fit the requirements. We move the mood history into the user profile. Left the space to following users and their moods. We also created a common space for the users to see all the moods posted to make them find new users to follow.  
-Lucy & Jingtao: UI modifying and offline functionalities.  
-Rosie: Common space logic and following users' moods page.  
-Chenqi: Profile page update, mood history update, following users page and fixed offline.  
-Ishan: Location functionalities.  
+Jingtao: Some UI designs and offline functionalities.  
+Lucy: Implemented the following users' page and common page and updated data structure on Firebase. Revised the program a little to implement the privacy level of moods as required.
+Rosie: Revise Common space logic and following users' moods page.  Implement comment functionality, the following requests and some other functionalities. In addition, she also helps fix bugs.
+Chenqi: Profile page update, mood history update, following users page and fixed offline. Implement and fix functionalities as required.
+Ishan: Location functionalities.  Implement the UML diagram and some testing code.
 Anraj: Image and photos and Location.  
   
 ***
@@ -111,6 +112,25 @@ Date: March 19,2025
 We followed the process and do some regular works.  
   
 ***
+Date: March 26, 2025
+Allocated corresponding testing tasks to each group member.
+Confirmed the next meeting date for March 29, 2025.
+
+Date: March 29, 2025
+Discussion:
+Wow Factor Implementation:
+Decided to implement a timeline feature for displaying users' mood posts.
+
+Task Refinement and Assignment:
+Lucy: Write test code for the common page. Update project wiki.
+Chenqi & Rosie: Correct code to address feedback from Part 3. Implement wow factor (timeline) and write test code for the profile page and mood history page.
+Ishan: Work on UML diagrams and testing for the map feature.
+Jingtao:Test add, edit, and offline functionalities.
+Anraj: Create test cases for image functionality. Responsible for downloading and managing Java documentation.
+
+Next Meeting:
+Agreed to meet again for a presentation rehearsal on Tuesday, April 1, 2025, at 6:00 PM.
+
 
 
 
