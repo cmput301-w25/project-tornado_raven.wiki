@@ -100,8 +100,10 @@ We had a meeting to update the user stories and check all the items in milestone
 ***
 Date: March 15,2025  
 We had a meeting to discuss the following process. As the requirements updated, we need to update our UI to better fit the requirements. We move the mood history into the user profile. Left the space to following users and their moods. We also created a common space for the users to see all the moods posted to make them find new users to follow.  
+
 Jingtao: Some UI designs and offline functionalities.  
-Lucy: Implemented the following users' page and common page and updated data structure on Firebase. 
+
+Lucy: Implement the following users' page and common page and update the data structure on Firebase. Implement privacy level of moods.
 
 Rosie: Revise Common space logic and following users' moods page.  Implement comment functionality, the following requests and some other functionalities. In addition, she also helps fix bugs.
 
