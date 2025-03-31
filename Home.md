@@ -74,7 +74,7 @@ UML DIagram:
 ![image](https://github.com/user-attachments/assets/834f8567-1c88-4579-bbdb-43fb177baa99)
 
 
-UML link (drawio): https://drive.google.com/file/d/12IreUiGihDAFG_6feonu1sgd7OVyjCPa/view?usp=sharing
+UML link (drawio): https://drive.google.com/file/d/1NPVZ0GpzJqt1MNznLsTYEqz48EY06Gn_/view?usp=sharing
 
 How pages are expected to interact:
 ![image](https://github.com/user-attachments/assets/2b42f7fa-cd53-49b8-8aa6-0dcef18771f7)
