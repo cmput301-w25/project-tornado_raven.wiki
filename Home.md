@@ -68,10 +68,12 @@ We had a team meeting during the lab hours after giving a presentation of our pr
 
 
 UML DIagram:
-![WhatsApp Image 2025-03-10 at 12 57 14_f4c307c0](https://github.com/user-attachments/assets/a3db10c0-8c4e-4b49-99c6-2ff218059468)
-![WhatsApp Image 2025-03-10 at 12 57 38_4f7dded9](https://github.com/user-attachments/assets/8dff5165-afb5-480c-9751-0e5aff7ad608)
+![image](https://github.com/user-attachments/assets/11a23059-b2c9-4229-86b8-0fbbc19b9b61)
+![image](https://github.com/user-attachments/assets/841cadbf-85f0-42dd-9542-a11f8dd0823c)
+![image](https://github.com/user-attachments/assets/45f6097a-7f29-4e5a-96a3-cd9888eb0586)
+![image](https://github.com/user-attachments/assets/834f8567-1c88-4579-bbdb-43fb177baa99)
 
-![WhatsApp Image 2025-03-10 at 12 57 58_c9c21bc9](https://github.com/user-attachments/assets/75ed6ec4-e9c2-45c1-a504-58fb553d1605)
+
 UML link (drawio): https://drive.google.com/file/d/12IreUiGihDAFG_6feonu1sgd7OVyjCPa/view?usp=sharing
 
 How pages are expected to interact:
