@@ -113,10 +113,12 @@ We followed the process and do some regular works.
   
 ***
 Date: March 26, 2025
+
 Allocated corresponding testing tasks to each group member.
 Confirmed the next meeting date for March 29, 2025.
 
 Date: March 29, 2025
+
 Discussion:
 Wow Factor Implementation:
 Decided to implement a timeline feature for displaying users' mood posts.
